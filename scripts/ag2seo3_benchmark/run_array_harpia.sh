@@ -12,6 +12,7 @@
 #SBATCH -t 3-00:00:00
 #SBATCH -o %x_%A_%a.out
 #SBATCH -e %x_%A_%a.err
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 set -u
 LIST=$1
 read -r DIR INP < <(sed -n "$((SLURM_ARRAY_TASK_ID + 1))p" "$LIST")

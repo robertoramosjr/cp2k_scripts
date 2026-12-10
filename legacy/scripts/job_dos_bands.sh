@@ -8,11 +8,10 @@
 #SBATCH --cpus-per-task=2
 #SBATCH --mem-per-cpu=2194M
 #SBATCH --partition=long
-#SBATCH --mail-user=roberto.ramos@unesp.br
-#SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH -o job_dos_bands.out
 #SBATCH -e job_dos_bands.error
 #SBATCH -J TiO2-dos-bands
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 #
 # Two CP2K steps, ONE queue allocation:
 #   1. verify-relax: quick GEO_OPT confirming the pymatgen-standardized cell

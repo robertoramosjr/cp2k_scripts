@@ -8,6 +8,7 @@
 #SBATCH --mem-per-cpu=2194M
 #SBATCH -o scan_%A_%a.out
 #SBATCH -e scan_%A_%a.err
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 #
 # One array task per sub-directory of SCAN_DIR (steps 01, 02, and a batch of
 # slabs from 07). Directories are taken in natural order (sort -V).

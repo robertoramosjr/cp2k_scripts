@@ -7,11 +7,10 @@
 #SBATCH -n 28
 #SBATCH -c 2
 #SBATCH --partition=long
-#SBATCH --mail-user=roberto.ramos@unesp.br
-#SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH -o job_etot.out
 #SBATCH -e job_etot.error
 #SBATCH -J TiO2-etot
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 #
 # Single production run (no array): 28 MPI ranks x 2 OpenMP threads = 56
 # cores, filling one full node -- follows the 2-threads/rank starting point

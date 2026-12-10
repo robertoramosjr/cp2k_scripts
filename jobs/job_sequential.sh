@@ -8,6 +8,7 @@
 #SBATCH --mem-per-cpu=2194M
 #SBATCH -o seq_%j.out
 #SBATCH -e seq_%j.err
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 #
 # Several run directories one after another in ONE allocation (for clusters
 # where arrays are unreliable or per-user limits make them pointless).

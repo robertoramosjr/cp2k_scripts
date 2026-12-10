@@ -7,11 +7,10 @@
 #SBATCH --ntasks-per-node=8
 #SBATCH --cpus-per-task=2
 #SBATCH --partition=short
-#SBATCH --mail-user=roberto.ramos@unesp.br
-#SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH -o job_kmeshstress_%A_%a.out
 #SBATCH -e job_kmeshstress_%A_%a.error
 #SBATCH -J TiO2-kmesh-stress
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 #
 # NOTE: --array is intentionally NOT set here (see job_cutoff_convergence_array.sh
 # for the same rationale). Pass it at submission time:

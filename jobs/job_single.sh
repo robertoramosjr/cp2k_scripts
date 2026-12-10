@@ -8,6 +8,7 @@
 #SBATCH --mem-per-cpu=2194M
 #SBATCH -o job_%j.out
 #SBATCH -e job_%j.err
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 #
 # One run directory (steps 03, 04, 05, or one slab from 07):
 #   sbatch ~/work_cp2k/jobs/job_single.sh RUN_DIR

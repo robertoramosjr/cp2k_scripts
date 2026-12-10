@@ -7,11 +7,10 @@
 #SBATCH -n 32
 #SBATCH --partition=short
 #SBATCH --mem=64G
-#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com
-#SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH -o job_cutoffconv.out
 #SBATCH -e job_cutoffconv.error
 #SBATCH -J TiO2-cutoffconv
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 
 ulimit -s unlimited
 ulimit -l unlimited

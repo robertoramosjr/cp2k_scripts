@@ -5,10 +5,10 @@
 #SBATCH -t 5-00:00:00
 #SBATCH -N 2 --ntasks-per-node=8
 #SBATCH -n 16
-#SBATCH --mail-user=roberto.ramos@unesp.br --mail-type=BEGIN,END,FAIL
 #SBATCH -o job_kmesh_stress.out
 #SBATCH -e job_kmesh_stress.error
 #SBATCH -J TiO2-kmesh-stress
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 
 ulimit -s unlimited
 ulimit -l unlimited

@@ -8,6 +8,7 @@
 #SBATCH --mem=60G
 #SBATCH -o %x_%j.out
 #SBATCH -e %x_%j.err
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 set -u
 DIR=$1; INP=$2
 module load modmat/cp2k/2026.2-intel

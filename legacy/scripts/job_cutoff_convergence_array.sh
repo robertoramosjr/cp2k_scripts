@@ -7,11 +7,10 @@
 #SBATCH --ntasks-per-node=8
 #SBATCH --cpus-per-task=2
 #SBATCH --partition=short
-#SBATCH --mail-user=roberto.ramos@unesp.br
-#SBATCH --mail-type=END,FAIL
 #SBATCH -o job_cutoffconv_%A_%a.out
 #SBATCH -e job_cutoffconv_%A_%a.error
 #SBATCH -J TiO2-cutoffconv
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 #
 # NOTE: --array is intentionally NOT set here -- it depends on how many
 # CUTOFF points exist in the scan, which is only known after

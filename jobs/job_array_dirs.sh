@@ -8,6 +8,7 @@
 #SBATCH --mem-per-cpu=2194M
 #SBATCH -o job_%A_%a.out
 #SBATCH -e job_%A_%a.err
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 #
 # One run directory per array task, listed one per line in DIRLIST (task N = line N):
 #   sbatch --array=1-2 ~/work_cp2k/jobs/job_array_dirs.sh DIRLIST

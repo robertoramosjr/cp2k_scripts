@@ -12,6 +12,7 @@
 #SBATCH -t 3-00:00:00
 #SBATCH -o %x_%j.out
 #SBATCH -e %x_%j.err
+#SBATCH --mail-user=robeerto.aguiar.ramos@gmail.com --mail-type=ALL
 set -u
 module load modmat/cp2k/2026.2-intel
 ulimit -s unlimited
